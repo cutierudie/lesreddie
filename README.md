@@ -1,5 +1,5 @@
 <p align="center">
-<img width="400" height="600" src="https:// files.catbox.moe/63qblm.jpg">
+<img width="400" height="600" src="https://files.catbox.moe/63qblm.jpg">
 
 <p align="center">
 art by @gomitwo on twt
